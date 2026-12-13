@@ -18,8 +18,7 @@ WHERE hire_date LIKE '%1986%'
 ;
 
 --List the manager of each department along with their dept_no, dept_name, emp_no, last and first name
-SELECT
-	dept_manager.dept_no,
+SELECT dept_manager.dept_no,
 	dept_manager.emp_no,
 	employees.last_name,
 	employees.first_name,
