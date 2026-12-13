@@ -4,7 +4,7 @@ You are the new data engineer at Pewlett Hackard (a fictional company). Your fir
 For this project, you’ll design the tables to hold the data from the CSV files, import the CSV files into a SQL database, and then answer questions about the data. That is, you’ll perform data modelling, data engineering, and data analysis, respectively.
 
 Data Modelling Part
-Starts with Inspecting the CSV files, and then sketching an ERD of the tables to be created. To create the sketch QuickDBD is used.
+Starts with Inspecting the CSV files, and then sketching an ERD of the tables to be created. To create the sketch, QuickDBD is used.
 
 Data Engineering Part
 Used the provided information to create a table schema for each of the six CSV files. Did the following:
